@@ -199,8 +199,6 @@ cargo build --target wasm32-wasip2 --release    # Extension WASM build (G3)
 - the Tier 2 modules in `src/` — Pure `std` module: `.env` lexer, `DOTENV001`–`DOTENV006` linter, matrix comparator, code reference scanner, HTTP readiness checker, schema drift comparator, secret masker, template generator, JSONC stripper, and `.vscode/settings.json` translator (30 unit tests)
 - `src/lib.rs` — Zed Extension WASM boundary: `dotenv-lsp` startup and configuration hooks
 
-Planning & Design: [PLAN.md](PLAN.md) · Requirements: [REQUIREMENTS.md](REQUIREMENTS.md) · Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
-
 ## License
 
 MIT — This extension is an independent Rust/WASM implementation inspired by [mikestead/vscode-dotenv](https://github.com/mikestead/vscode-dotenv) (MIT), [dotenv-linter/dotenv-linter](https://github.com/dotenv-linter/dotenv-linter) (MIT), and [irongeek/vscode-env](https://github.com/irongeek/vscode-env) (MIT).
